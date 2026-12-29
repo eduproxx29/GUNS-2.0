@@ -1,0 +1,15 @@
+name: GunGuard
+version: 2.0
+main: com.eduproxx.gunguard.GunGuard
+api-version: '1.21'
+author: EDUPROXX29
+description: Arsenal táctico para minijuegos, equipos (admin), puntos de captura 5x5 y reset manual de arenas.
+commands:
+  gg:
+    description: Comandos de administrador para GunGuard 2.0
+    usage: /gg <give|clear|win|pos1|pos2|arena> ...
+    permission: gunguard.admin
+permissions:
+  gunguard.admin:
+    description: Permite gestionar armas, equipos, victoria y arenas de GunGuard.
+    default: op
